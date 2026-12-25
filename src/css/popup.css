@@ -1,0 +1,29 @@
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    padding: 8px;
+    font-family: system-ui
+}
+
+h1 {
+    font-size: 1.17em;
+}
+
+input, button {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.date-navigation {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 4px;
+}

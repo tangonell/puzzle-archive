@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <header>
+        <h1>Puzzle Archive</h1>
+    </header>
+    <main class="navigation">
+        <div class="input-group">
+            <label for="wordleDate">Date override:</label>
+            <input type="date" id="wordleDate" readonly>
+        </div>
+        <div class="input-group">
+            <label for="dateInput">Select a date:</label>
+            <div class="date-navigation">
+                <button type="button" id="previousButton" aria-label="Previous day" title="Previous day">&#8592;</button>
+                <input type="date" id="dateInput" min="2021-06-19" max="9999-12-31"/>
+                <button type="button" id="nextButton" aria-label="Next day" title="Next day">&#8594;</button>
+            </div>
+        </div>
+        <button type="button" id="updateButton">Update</button>
+    </main>
+    <script src="js/popup.js"></script>
+</body>
+</html>
